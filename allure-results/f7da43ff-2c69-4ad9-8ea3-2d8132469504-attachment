@@ -1,0 +1,61 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - link "Tui logo" [ref=e10] [cursor=pointer]:
+            - /url: https://www.tui.nl
+            - img "Tui logo" [ref=e11]
+          - navigation [ref=e12]:
+            - listitem
+            - listitem
+            - link "Service & Contact" [ref=e13] [cursor=pointer]:
+              - /url: https://www.tui.nl/contact/
+            - listitem [ref=e14]
+        - navigation [ref=e17]:
+          - link "Vakanties" [ref=e18] [cursor=pointer]:
+            - /url: https://www.tui.nl/vakantie/
+            - generic [ref=e19]: Vakanties
+          - link "Vliegtickets" [ref=e20] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/
+            - generic [ref=e21]: Vliegtickets
+          - link "Cruises" [ref=e22] [cursor=pointer]:
+            - /url: https://www.tui.nl/cruise/
+            - generic [ref=e23]: Cruises
+          - button "Meer reizen" [ref=e24]:
+            - button "Meer reizen" [ref=e25]:
+              - generic [ref=e26]: Meer reizen
+              - img [ref=e27]
+          - listitem
+  - generic "location Editorial" [ref=e31]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - button "Bestemming of Hotel Location pin" [ref=e39] [cursor=pointer]:
+          - generic [ref=e40]: Bestemming of Hotel
+          - generic [ref=e41]:
+            - textbox "Bestemming of Hotel" [ref=e42]:
+              - /placeholder: Geen voorkeur
+            - img "Location pin"
+        - button "Vertrekdatum Calendar" [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]: Vertrekdatum
+          - generic [ref=e47]:
+            - textbox "Vertrekdatum" [ref=e48]:
+              - /placeholder: Geen voorkeur
+            - img "Calendar"
+        - button "Reisduur Reisduur Chevron down" [ref=e51] [cursor=pointer]:
+          - generic [ref=e52]: Reisduur
+          - generic [ref=e53]:
+            - button "Reisduur" [ref=e55]:
+              - generic [ref=e56]: Reisduur
+            - img "Chevron down"
+        - button "Reiziger(s) 2 volwassenen Passengers" [ref=e59] [cursor=pointer]:
+          - generic [ref=e60]: Reiziger(s)
+          - generic [ref=e61]:
+            - textbox "Reiziger(s)" [ref=e62]: 2 volwassenen
+            - img "Passengers"
+        - button "button_Zoeken" [ref=e64] [cursor=pointer]: Zoeken
+      - button "Zoekopdracht wissen" [ref=e66] [cursor=pointer]
+```

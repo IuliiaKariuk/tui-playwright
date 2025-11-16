@@ -1,0 +1,56 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - link "Tui logo" [ref=e10] [cursor=pointer]:
+            - /url: https://www.tui.nl
+            - img "Tui logo" [ref=e11]
+          - navigation [ref=e12]:
+            - listitem
+            - listitem
+            - link "Service & Contact" [ref=e13] [cursor=pointer]:
+              - /url: https://www.tui.nl/contact/
+            - listitem [ref=e14]
+        - navigation [ref=e17]:
+          - link "Vakanties" [ref=e18] [cursor=pointer]:
+            - /url: https://www.tui.nl/vakantie/
+            - generic [ref=e19]: Vakanties
+          - link "Vliegtickets" [ref=e20] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/
+            - generic [ref=e21]: Vliegtickets
+          - link "Cruises" [ref=e22] [cursor=pointer]:
+            - /url: https://www.tui.nl/cruise/
+            - generic [ref=e23]: Cruises
+          - button "Meer reizen" [ref=e24]:
+            - button "Meer reizen" [ref=e25]:
+              - generic [ref=e26]: Meer reizen
+              - img [ref=e27]
+          - listitem
+  - generic [ref=e29]:
+    - generic:
+      - generic "back to hotel details page link"
+      - generic "progressbar navigation"
+      - generic "price change component"
+      - generic "sales quote"
+      - generic "sales quote"
+    - heading "page heading" [level=1] [ref=e32]: Vakantie samenstellen
+    - generic:
+      - generic "holiday summary"
+      - generic "your flights"
+      - generic "seat ancillary"
+      - generic "seat type ancillary"
+      - generic "luggage ancillary"
+      - generic "Flights link"
+    - generic "Special Assistance"
+    - generic "Room ancillary"
+    - generic "Summary page room and board"
+    - generic "Summary page Insurance component"
+    - generic "price breakdownV2"
+    - generic "Free Cancellation"
+    - generic "sales quote"
+  - contentinfo
+```

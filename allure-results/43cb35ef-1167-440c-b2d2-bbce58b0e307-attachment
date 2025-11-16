@@ -1,0 +1,589 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - link "Tui logo" [ref=e10] [cursor=pointer]:
+            - /url: https://www.tui.nl
+            - img "Tui logo" [ref=e11]
+          - navigation [ref=e12]:
+            - listitem [ref=e13]:
+              - button "Open" [ref=e16] [cursor=pointer]
+            - listitem [ref=e18]:
+              - button "Open" [ref=e21] [cursor=pointer]
+            - link "Service & Contact" [ref=e23] [cursor=pointer]:
+              - /url: https://www.tui.nl/contact/
+            - listitem [ref=e24]:
+              - generic:
+                - generic:
+                  - main
+                - generic:
+                  - main
+        - navigation [ref=e27]:
+          - link "Vakanties" [ref=e28] [cursor=pointer]:
+            - /url: https://www.tui.nl/vakantie/
+            - generic [ref=e29]: Vakanties
+          - link "Vliegtickets" [ref=e30] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/
+            - generic [ref=e31]: Vliegtickets
+          - link "Cruises" [ref=e32] [cursor=pointer]:
+            - /url: https://www.tui.nl/cruise/
+            - generic [ref=e33]: Cruises
+          - button "Meer reizen" [ref=e34]:
+            - button "Meer reizen" [ref=e35]:
+              - generic [ref=e36]: Meer reizen
+              - img [ref=e37]
+          - button "Zoeken" [ref=e39]:
+            - button "Zoeken" [ref=e43] [cursor=pointer]:
+              - generic [ref=e45]: Zoeken
+  - generic [ref=e47]:
+    - generic [ref=e48]:
+      - generic "back to hotel details page link" [ref=e49]:
+        - link "Terug naar overzicht" [ref=e52] [cursor=pointer]:
+          - /url: /h/nl/bookaccommodation?productCode=A0210201&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=c61443b1-562e-4c32-8240-c3709ed579cc:1:1-2-3&outtransfer=f0c983c6-0fb4-4b42-8d68-1d12c4e60bd1:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=8557c619-014c-4c6b-862d-0601ff8d5e6a&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=741dc24f-b039-4e43-b8d6-91a72ad322e4&&greatDealDiscount=0&bb=GT06-AI&price=pp
+          - img [ref=e53]
+          - text: Terug naar overzicht
+      - generic "progressbar navigation" [ref=e55]:
+        - generic [ref=e59]:
+          - generic [ref=e61]:
+            - generic [ref=e62]:
+              - generic [ref=e63]:
+                - generic [ref=e64]:
+                  - generic "price per person" [ref=e65]: €1949.79 p.p.
+                  - generic "pricePanel total price" [ref=e66]:
+                    - generic [ref=e67]:
+                      - text: Totale reissom €5849.38
+                      - img [ref=e69] [cursor=pointer]
+                - button "button" [ref=e72] [cursor=pointer]: Boek Nu
+              - generic [ref=e74]:
+                - generic:
+                  - generic: Incl €1171.00 Korting
+            - generic [ref=e76]: Gratis annuleren mogelijk t/m 23 Nov. 2025
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - link "HOTEL_DETAILS" [ref=e80]:
+                - /url: /h/nl/bookaccommodation?productCode=A0210201&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=c61443b1-562e-4c32-8240-c3709ed579cc:1:1-2-3&outtransfer=f0c983c6-0fb4-4b42-8d68-1d12c4e60bd1:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=8557c619-014c-4c6b-862d-0601ff8d5e6a&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=741dc24f-b039-4e43-b8d6-91a72ad322e4&&greatDealDiscount=0&bb=GT06-AI&price=pp
+                - text: ACCOMMODATIE DETAILS
+            - listitem [ref=e81]:
+              - generic "YOUR_HOLIDAY" [ref=e82]: VAKANTIE SAMENSTELLEN
+            - listitem [ref=e83]:
+              - link "PASSENGER_DETAILS" [ref=e84]:
+                - /url: /h/nl/book/passengerdetails
+                - text: BOEKEN
+      - generic "price change component"
+      - generic "sales quote"
+      - generic "sales quote"
+    - heading "page heading" [level=1] [ref=e89]: Vakantie samenstellen
+    - generic [ref=e90]:
+      - generic "holiday summary":
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - img "Hotel Riu Palace Aruba" [ref=e94]
+            - generic [ref=e95]:
+              - generic [ref=e96]: Hotel Riu Palace Aruba
+              - generic [ref=e97]: Palm Beach, Aruba, Aruba
+              - generic "ratings" [ref=e99]:
+                - img [ref=e101]
+                - img [ref=e105]
+                - img [ref=e109]
+                - img [ref=e113]
+                - img [ref=e117]
+          - generic [ref=e120]:
+            - listitem [ref=e121]:
+              - img [ref=e123]
+              - generic [ref=e129]: vr 23 okt. 2026 - 9 Dagen (7 Nachten)
+            - listitem [ref=e130]:
+              - img [ref=e132]
+              - generic [ref=e135]: 2 Volwassenen, 1 Kind (5 jaar)
+            - listitem [ref=e136]:
+              - img [ref=e138]
+              - generic [ref=e142]: All inclusive
+              - link "Bewerk" [ref=e143] [cursor=pointer]:
+                - /url: /h/nl/book/flow/roomoptions
+            - listitem [ref=e144]:
+              - img [ref=e146]
+              - list [ref=e149]:
+                - listitem [ref=e150]: 1× Tweepersoonskamer, Voordeel, Frans balkon, 1-4 pers.
+              - link "Bewerk" [ref=e151] [cursor=pointer]:
+                - /url: /h/nl/book/flow/roomoptions
+            - listitem [ref=e152]:
+              - img [ref=e154]
+              - generic [ref=e157]: Amsterdam - Aruba
+            - listitem [ref=e158]:
+              - img [ref=e160]
+              - generic [ref=e170]: Bustransfer
+            - link "Bekijk de prijsdetails" [ref=e171] [cursor=pointer]:
+              - /url: /h/nl/book/flow/detailedbreakdown
+      - generic "Room ancillary" [ref=e172]:
+        - generic [ref=e173]:
+          - generic [ref=e175]:
+            - generic [ref=e177]:
+              - generic [ref=e178]:
+                - generic "simple-popup":
+                  - img [ref=e182] [cursor=pointer]
+              - generic [ref=e184]:
+                - heading "Tweepersoonskamer, Voordeel, Frans balkon, 1-4 pers." [level=5] [ref=e186]
+                - generic "simple-popup" [ref=e188]:
+                  - link "Meer informatie" [ref=e190] [cursor=pointer]:
+                    - /url: javascript:void(0)
+              - generic [ref=e191]:
+                - paragraph
+                - button "button" [ref=e192]: Inbegrepen
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - generic "simple-popup":
+                  - img [ref=e199] [cursor=pointer]
+              - generic [ref=e201]:
+                - heading "Tweepersoonskamer, Frans balkon, 1-4 pers." [level=5] [ref=e203]
+                - generic "simple-popup" [ref=e205]:
+                  - link "Meer informatie" [ref=e207] [cursor=pointer]:
+                    - /url: javascript:void(0)
+              - generic [ref=e208]:
+                - paragraph [ref=e209]: +€226.00 ( +€10.76 p.p.p.n.)
+                - button "button" [ref=e210] [cursor=pointer]: Selecteer
+            - generic [ref=e212]:
+              - generic [ref=e213]:
+                - generic "simple-popup":
+                  - img [ref=e217] [cursor=pointer]
+              - generic [ref=e219]:
+                - heading "Juniorsuite, Balkon of terras, Beperkt zeezicht, 1-4 pers." [level=5] [ref=e221]
+                - generic "simple-popup" [ref=e223]:
+                  - link "Meer informatie" [ref=e225] [cursor=pointer]:
+                    - /url: javascript:void(0)
+              - generic [ref=e226]:
+                - paragraph [ref=e227]: +€534.00 ( +€25.43 p.p.p.n.)
+                - button "button" [ref=e228] [cursor=pointer]: Selecteer
+          - link "Meer kamers & verzorging" [ref=e230] [cursor=pointer]:
+            - /url: /h/nl/book/flow/roomoptions
+            - generic [ref=e231]: Meer kamers & verzorging
+      - generic [ref=e232]:
+        - heading "section title" [level=2] [ref=e234]:
+          - img [ref=e236]
+          - text: Mijn Verzorging
+        - generic [ref=e240]:
+          - generic [ref=e241]:
+            - heading "All Inclusive" [level=2] [ref=e242]
+            - paragraph [ref=e243]:
+              - img [ref=e244]
+              - generic [ref=e246]: Ontbijt, lunch, diner, drankjes, snacks
+          - link "button" [ref=e248] [cursor=pointer]:
+            - /url: /h/nl/book/flow/roomoptions
+            - button "button" [ref=e249]: Bekijk verzorgingstypes
+      - generic "your flights" [ref=e250]:
+        - generic [ref=e253]:
+          - heading "section title" [level=2] [ref=e255]:
+            - img [ref=e257]
+            - text: Jouw vluchten
+          - generic [ref=e260]:
+            - generic [ref=e263]:
+              - generic [ref=e264]:
+                - generic [ref=e265]:
+                  - generic [ref=e267]:
+                    - img [ref=e269]
+                    - generic [ref=e271]: Heenvlucht
+                  - generic [ref=e273]: vr 23 okt. 2026
+                - generic [ref=e274]:
+                  - generic [ref=e275]:
+                    - paragraph [ref=e276]: 10:20
+                    - generic [ref=e278]: Amsterdam
+                    - generic [ref=e279]: AMS
+                  - generic [ref=e280]:
+                    - generic [ref=e282] [cursor=pointer]: 1 Tussenlanding - Zonder overstap
+                    - img [ref=e285]
+                  - generic [ref=e287]:
+                    - paragraph [ref=e288]: 17:15
+                    - generic [ref=e290]: Aruba
+                    - generic [ref=e291]: AUA
+                  - generic [ref=e293]: TUI fly
+              - generic [ref=e294]:
+                - generic [ref=e295]:
+                  - generic [ref=e297]:
+                    - img [ref=e299]
+                    - generic [ref=e301]: Terugvlucht
+                  - generic [ref=e303]: vr 30 okt. 2026
+                - generic [ref=e304]:
+                  - generic [ref=e305]:
+                    - paragraph [ref=e306]: 20:10
+                    - generic [ref=e308]: Aruba
+                    - generic [ref=e309]: AUA
+                  - generic [ref=e310]:
+                    - generic [ref=e311]: Rechtstreeks
+                    - img [ref=e313]
+                  - generic [ref=e315]:
+                    - paragraph [ref=e316]: 11:05
+                    - link "short description" [ref=e318] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                      - tooltip "short description" [ref=e319]: +1 dag
+                    - generic [ref=e320]: Amsterdam
+                    - generic [ref=e321]: AMS
+                  - generic [ref=e323]: TUI fly
+            - generic "alternative flights" [ref=e324]:
+              - generic "show alt flights" [ref=e326] [cursor=pointer]:
+                - text: Bekijk alternatieve vluchten
+                - img [ref=e327]
+      - generic "luggage ancillary" [ref=e329]:
+        - generic [ref=e331]:
+          - heading "section title" [level=2] [ref=e334]:
+            - img [ref=e336]
+            - text: Bagage
+          - generic [ref=e343]:
+            - generic [ref=e345]: 1 persoonlijk item + 10kg handbagage (55x40x20cm)x3 Inbegrepen
+            - generic [ref=e346]: Niet inbegrepen
+            - separator [ref=e347]
+            - generic [ref=e349]:
+              - generic [ref=e351]:
+                - generic [ref=e352]: Volwassene 1
+                - generic [ref=e353]:
+                  - generic [ref=e355]:
+                    - generic [ref=e357]: 0kg
+                    - generic [ref=e358]: Inbegrepen
+                  - generic [ref=e360]:
+                    - generic [ref=e362]: 20kg
+                    - generic [ref=e363]:
+                      - paragraph [ref=e364]: +€74
+                      - button "button" [ref=e365] [cursor=pointer]: Selecteer
+                  - generic [ref=e366]:
+                    - generic [ref=e368]: Aanbevolen
+                    - generic [ref=e369]:
+                      - generic [ref=e371]: 25kg
+                      - generic [ref=e372]:
+                        - paragraph [ref=e373]: +€90
+                        - button "button" [ref=e374] [cursor=pointer]: Selecteer
+              - generic [ref=e376]:
+                - generic [ref=e377]: Volwassene 2
+                - generic [ref=e378]:
+                  - generic [ref=e380]:
+                    - generic [ref=e382]: 0kg
+                    - generic [ref=e383]: Inbegrepen
+                  - generic [ref=e385]:
+                    - generic [ref=e387]: 20kg
+                    - generic [ref=e388]:
+                      - paragraph [ref=e389]: +€74
+                      - button "button" [ref=e390] [cursor=pointer]: Selecteer
+                  - generic [ref=e391]:
+                    - generic [ref=e393]: Aanbevolen
+                    - generic [ref=e394]:
+                      - generic [ref=e396]: 25kg
+                      - generic [ref=e397]:
+                        - paragraph [ref=e398]: +€90
+                        - button "button" [ref=e399] [cursor=pointer]: Selecteer
+              - generic [ref=e401]:
+                - generic [ref=e402]: Kind 1
+                - generic [ref=e403]:
+                  - generic [ref=e405]:
+                    - generic [ref=e407]: 0kg
+                    - generic [ref=e408]: Inbegrepen
+                  - generic [ref=e410]:
+                    - generic [ref=e412]: 20kg
+                    - generic [ref=e413]:
+                      - paragraph [ref=e414]: +€74
+                      - button "button" [ref=e415] [cursor=pointer]: Selecteer
+                  - generic [ref=e416]:
+                    - generic [ref=e418]: Aanbevolen
+                    - generic [ref=e419]:
+                      - generic [ref=e421]: 25kg
+                      - generic [ref=e422]:
+                        - paragraph [ref=e423]: +€90
+                        - button "button" [ref=e424] [cursor=pointer]: Selecteer
+            - generic "simple-popup" [ref=e425]:
+              - link "Meer informatie" [ref=e428] [cursor=pointer]:
+                - /url: javascript:void(0)
+      - generic "seat ancillary" [ref=e429]:
+        - generic [ref=e431]:
+          - heading "section title" [level=2] [ref=e433]: Mijn zitcomfort & upgrades
+          - generic [ref=e434]:
+            - generic [ref=e435]: Upgrades zijn van toepassing op de heen- en terugvlucht voor alle reizigers.Kinderen onder de 12 jaar zitten altijd naast een volwassene uit de reservering. Zij zitten naast elkaar op dezelfde rij of aan de andere kant van het gangpad.
+            - generic [ref=e436]:
+              - generic "ECO_CLASS" [ref=e437] [cursor=pointer]:
+                - generic [ref=e438]:
+                  - img [ref=e440]
+                  - heading "Economy" [level=4] [ref=e442]
+                - generic [ref=e443]:
+                  - generic [ref=e444]: Vanaf 30 dagen voor vertrek kan je tegen betaling een stoel reserveren.
+                  - paragraph [ref=e449]: Geselecteerd
+              - generic "DEL_CLASS" [ref=e450] [cursor=pointer]:
+                - generic [ref=e451]:
+                  - img [ref=e453]
+                  - heading "Deluxe" [level=4] [ref=e455]
+                - generic [ref=e456]:
+                  - generic [ref=e457]:
+                    - list [ref=e459]:
+                      - listitem [ref=e460]: 10 kg handbagage
+                      - listitem [ref=e461]: 40 kg ruimbagage (10 kg voor baby's t/m 1 jaar)
+                      - listitem [ref=e462]: Eigen check-in balie
+                      - listitem [ref=e463]: Gratis stoelreservering
+                      - listitem [ref=e464]: Minimum beenruimte van 106 cm
+                      - listitem [ref=e465]: Glas champagne om je aan boord te verwelkomen
+                      - listitem [ref=e466]: Maaltijd met drankjes en snacks
+                      - listitem [ref=e467]: Verzorgingskit (oordopjes, slaapmasker en sokken)
+                    - list [ref=e468]:
+                      - listitem [ref=e469]:
+                        - generic [ref=e470]: "Fast Lane op de vertrekluchthaven:"
+                        - generic [ref=e471]: "- Amsterdam"
+                    - list [ref=e472]:
+                      - listitem [ref=e473]:
+                        - generic [ref=e474]: "Loungetoegang op de vertrekluchthaven:"
+                        - generic [ref=e475]: "- Amsterdam"
+                  - paragraph [ref=e480]: +€2400 (+€800 per volwassene, +€800 per kind)
+            - generic "simple-popup" [ref=e482]:
+              - link "Meer informatie" [ref=e485] [cursor=pointer]:
+                - /url: javascript:void(0)
+      - generic "seat type ancillary" [ref=e486]:
+        - generic [ref=e488]:
+          - heading "section title" [level=2] [ref=e490]: Zitcomfort
+          - generic [ref=e491]:
+            - generic [ref=e493]: Reserveer je stoeltype in myTUI vanaf 30 dagen tot 48 uur voor vertrek (74 uur voor langeafstandsvluchten). Niet inbegrepen voor Standaard- en Comfort-stoelen. Indien je het stoeltype aan de nooduitgang wenst, boek dan Economy en vanaf 30 dagen voor vertrek kan je via Stoelreservering je stoeltype aan de noodingang bijboeken.
+            - generic "STD_SEAT" [ref=e494] [cursor=pointer]:
+              - generic [ref=e495]:
+                - img [ref=e500]
+                - generic [ref=e501]:
+                  - heading "Standaard stoelen" [level=4] [ref=e502]
+                  - paragraph [ref=e503]: Inbegrepen
+              - generic [ref=e504]: Standaard stoelen (71 cm beenruimte)
+            - generic "COM_SEAT" [ref=e505] [cursor=pointer]:
+              - generic [ref=e506]:
+                - img [ref=e511]
+                - generic [ref=e512]:
+                  - heading "Comfort stoelen" [level=4] [ref=e513]
+                  - paragraph [ref=e514]: +€270 (+€90pp)
+              - generic [ref=e515]:
+                - list [ref=e518]:
+                  - listitem [ref=e519]: Meer beenruimte
+                  - listitem [ref=e520]: Minimaal 78 cm beenruimte
+                - generic [ref=e521]: Beperkte beschikbaarheid!
+      - generic "Flights link"
+    - generic "Special Assistance" [ref=e522]:
+      - generic [ref=e523]:
+        - heading "section title" [level=2] [ref=e525]:
+          - img [ref=e527]
+          - text: Speciale Assistentie
+        - generic [ref=e529]:
+          - paragraph [ref=e530]:
+            - text: We vinden het belangrijk dat je reis zo gemakkelijk en comfortabel mogelijk verloopt.
+            - generic [ref=e531] [cursor=pointer]:
+              - text: Lees meer
+              - img [ref=e532]
+          - generic [ref=e534]: Laat ons vooraf weten als je speciale assistentie nodig hebt zodat we je kunnen helpen. Ga naar je boeking en geef aan welke assistentie je nodig hebt. Reis je met een eigen (elektrische) rolstoel of scootmobiel, vul dan ook het formulier in.
+    - generic "Summary page room and board"
+    - generic "Summary page Insurance component" [ref=e537]:
+      - generic [ref=e540]:
+        - heading "section title" [level=2] [ref=e542]:
+          - img [ref=e544]
+          - text: Verzekering
+        - navigation [ref=e547]:
+          - link "Bekijk verzekeringsopties" [ref=e548] [cursor=pointer]:
+            - /url: /h/nl/book/flow/extraoptions
+            - generic [ref=e549]: Bekijk verzekeringsopties
+            - img [ref=e551]
+    - generic "price breakdownV2" [ref=e553]:
+      - generic [ref=e556]:
+        - heading "section title" [level=2] [ref=e559]:
+          - img [ref=e561]
+          - text: Prijsdetails
+        - generic [ref=e563]:
+          - generic [ref=e565]:
+            - generic [ref=e566]:
+              - img "Hotel Riu Palace Aruba" [ref=e568]
+              - generic [ref=e569]:
+                - generic [ref=e570]: Hotel Riu Palace Aruba
+                - generic [ref=e571]: Palm Beach, Aruba, Aruba
+                - generic "ratings" [ref=e573]:
+                  - img [ref=e575]
+                  - img [ref=e579]
+                  - img [ref=e583]
+                  - img [ref=e587]
+                  - img [ref=e591]
+            - link "show more link" [ref=e597] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e598]:
+                - text: Bekijk overzicht
+                - img [ref=e600]
+          - list [ref=e602]:
+            - listitem [ref=e603]: Te betalen aan TUI
+            - listitem "basicholiday" [ref=e604]:
+              - generic [ref=e605]:
+                - text: Basisvakantie
+                - generic [ref=e606]: €6967.00
+              - generic [ref=e607]: (Luchthavenbelasting inbegrepen €416.55)
+            - listitem "onlinediscount" [ref=e608]:
+              - generic [ref=e609]:
+                - text: Totale korting
+                - generic [ref=e610]: "-€ 1171.00"
+              - link "show more link" [ref=e614] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=e615]:
+                  - text: Toon kortingsdetails
+                  - img [ref=e617]
+            - generic [ref=e619]:
+              - listitem [ref=e620]:
+                - text: Verplichte kosten (totaal)
+                - generic [ref=e621]: €17.50
+              - link "show more link" [ref=e625] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=e626]:
+                  - text: Toon verplichte kosten
+                  - img [ref=e628]
+            - listitem [ref=e630]:
+              - generic [ref=e631]: Subtotaal
+              - generic [ref=e632]: €5813.50
+            - listitem [ref=e633]: Ter plaatse te betalen
+            - generic [ref=e634]:
+              - listitem [ref=e635]:
+                - text: Ter plaatse te betalen (totaal)
+                - generic [ref=e636]: €35.88
+              - link "show more link" [ref=e640] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=e641]:
+                  - text: Toon details ter plaatse te betalen
+                  - img [ref=e643]
+            - listitem [ref=e645]:
+              - generic [ref=e646]: Subtotaal
+              - generic [ref=e647]: €35.88
+            - listitem [ref=e648]:
+              - text: Gemiddelde prijs per persoon
+              - generic [ref=e649]:
+                - text: €1949
+                - generic [ref=e650]: ".79"
+              - link "Bekijk de prijsdetails" [ref=e652] [cursor=pointer]:
+                - /url: /h/nl/book/flow/detailedbreakdown
+            - listitem [ref=e653]:
+              - text: Totale reissom
+              - generic [ref=e654]:
+                - text: €5849
+                - generic [ref=e655]: ".38"
+          - button "button" [ref=e657] [cursor=pointer]: Boek Nu
+          - generic [ref=e658]:
+            - img [ref=e659]
+            - generic [ref=e661]:
+              - generic [ref=e663]: Gratis annuleren mogelijk t/m 23 Nov. 2025
+              - link "details cancellation link" [ref=e664] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=e665]: De algemene voorwaarden zijn van toepassing
+    - generic "Free Cancellation"
+    - generic "sales quote"
+  - contentinfo [ref=e666]:
+    - generic [ref=e671]:
+      - generic [ref=e672]:
+        - generic [ref=e673]:
+          - img "Mail" [ref=e674]
+          - generic [ref=e675]:
+            - text: Nieuwsbrief
+            - link "Krijg wekelijks de beste deals in je mailbox." [ref=e676] [cursor=pointer]:
+              - /url: https://www.tui.nl/nieuwsbrief/
+        - generic [ref=e677]:
+          - button "TUI Nederland" [ref=e679]:
+            - img "nl" [ref=e680]
+            - generic [ref=e681]: TUI Nederland
+          - generic "Social media links" [ref=e682]:
+            - link "Facebook" [ref=e683] [cursor=pointer]:
+              - /url: https://nl-nl.facebook.com/TUINederland/
+              - img [ref=e684]
+            - link "Twitter" [ref=e685] [cursor=pointer]:
+              - /url: https://twitter.com/tuinederland
+              - img [ref=e686]
+            - link "Youtube" [ref=e687] [cursor=pointer]:
+              - /url: https://www.youtube.com/tuinederland
+              - img [ref=e688]
+            - link "Instagram" [ref=e689] [cursor=pointer]:
+              - /url: https://www.instagram.com/tuinederland/
+              - img [ref=e690]
+      - generic [ref=e691]:
+        - generic "TUI vakanties" [ref=e692]:
+          - generic [ref=e693]: TUI vakanties
+          - link "TUI Groups & Incentives" [ref=e694] [cursor=pointer]:
+            - /url: https://www.tui.nl/groups-incentives/
+          - link "Brochures" [ref=e695] [cursor=pointer]:
+            - /url: https://www.tui.nl/brochures/
+          - link "Verantwoorder reizen" [ref=e696] [cursor=pointer]:
+            - /url: https://www.tui.nl/verantwoorder-reizen/
+          - link "Last minute" [ref=e697] [cursor=pointer]:
+            - /url: https://www.tui.nl/last-minute/
+          - link "Actievoorwaarden" [ref=e698] [cursor=pointer]:
+            - /url: https://www.tui.nl/campagne-voorwaarden/
+          - link "Blog" [ref=e699] [cursor=pointer]:
+            - /url: https://www.tui.nl/smile/
+          - link "Sitemap" [ref=e700] [cursor=pointer]:
+            - /url: https://www.tui.nl/sitemap/
+          - link "TUI België" [ref=e701] [cursor=pointer]:
+            - /url: https://www.tui.be/nl
+          - link "Reisbureau" [ref=e702] [cursor=pointer]:
+            - /url: https://www.tui.nl/reisbureaus/
+          - link "Veelgestelde vragen" [ref=e703] [cursor=pointer]:
+            - /url: https://www.tui.nl/klantenservice/
+        - generic "Goed voorbereid op reis" [ref=e704]:
+          - generic [ref=e705]: Goed voorbereid op reis
+          - link "TUI App" [ref=e706] [cursor=pointer]:
+            - /url: https://www.tui.nl/app/
+          - link "Online inchecken Transavia" [ref=e707] [cursor=pointer]:
+            - /url: https://www.transavia.com/tui/nl-NL/home/?utm_source=CH-tui&utm_medium=website&utm_campaign=MT
+          - link "Excursies op de bestemming" [ref=e708] [cursor=pointer]:
+            - /url: https://www.tui.nl/excursies/
+          - link "Goed voorbereid op reis" [ref=e709] [cursor=pointer]:
+            - /url: https://www.tui.nl/goed-voorbereid-op-reis/
+          - link "Verzekeringen" [ref=e710] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Autohuur" [ref=e711] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Parkeren op de luchthaven" [ref=e712] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Luchthavenvervoer" [ref=e713] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Visum & vaccinaties" [ref=e714] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Bekijk alle extra's" [ref=e715] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+        - generic "Vliegen met TUI fly" [ref=e716]:
+          - generic [ref=e717]: Vliegen met TUI fly
+          - link "Online inchecken TUI fly" [ref=e718] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/services/inchecken/
+          - link "Stoelreservering" [ref=e719] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/services/stoelreservering/
+          - link "Bagage" [ref=e720] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/services/bagage/
+          - link "Bekijk alle TUI fly services" [ref=e721] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/services/
+          - link "TUI Cargo" [ref=e722] [cursor=pointer]:
+            - /url: https://www.tuifly.be/nl/cargo/
+        - generic "TUI Nederland" [ref=e723]:
+          - generic [ref=e724]: TUI Nederland
+          - link "Over TUI Nederland" [ref=e725] [cursor=pointer]:
+            - /url: https://www.tui.nl/corporate/nl
+          - link "Pers en media" [ref=e726] [cursor=pointer]:
+            - /url: https://www.tui.nl/corporate/nl/newsroom
+          - link "Voorwaarden" [ref=e727] [cursor=pointer]:
+            - /url: https://www.tui.nl/corporate/nl/algemene-voorwaarden
+          - link "Disclaimer" [ref=e728] [cursor=pointer]:
+            - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - link "Copyright" [ref=e729] [cursor=pointer]:
+            - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - link "Privacy & cookies" [ref=e730] [cursor=pointer]:
+            - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - link "Open cookievoorkeuren" [ref=e731] [cursor=pointer]:
+            - /url: javascript:utag.gdpr.showExplicitConsent()
+          - link "Klacht?" [ref=e732] [cursor=pointer]:
+            - /url: https://www.tui.nl/klantenservice/?vraag=140863
+          - link "Toegankelijkheid" [ref=e733] [cursor=pointer]:
+            - /url: https://www.tui.nl/toegankelijkheid/
+          - link "Deel een zorg" [ref=e734] [cursor=pointer]:
+            - /url: https://www.tuigroup.com/en-en/responsibility/how-to-raise-a-concern
+      - navigation [ref=e738]:
+        - link "Anvr" [ref=e739] [cursor=pointer]:
+          - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - img "Anvr" [ref=e740]
+        - link "sgr" [ref=e741] [cursor=pointer]:
+          - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - img "sgr" [ref=e742]
+        - link "calamiteitenfonds" [ref=e743] [cursor=pointer]:
+          - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - img "calamiteitenfonds" [ref=e744]
+        - link "thuiswinkel" [ref=e745] [cursor=pointer]:
+          - /url: https://www.tui.nl/thuiswinkel-waarborg/
+          - img "thuiswinkel" [ref=e746]
+      - generic [ref=e748]:
+        - generic [ref=e749]: © TUI Nederland
+        - generic:
+          - navigation
+```

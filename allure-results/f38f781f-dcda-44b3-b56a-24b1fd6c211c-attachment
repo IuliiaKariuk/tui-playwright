@@ -1,0 +1,1017 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - link "Tui logo" [ref=e10] [cursor=pointer]:
+            - /url: https://www.tui.nl
+            - img "Tui logo" [ref=e11]
+          - navigation [ref=e12]:
+            - listitem [ref=e13]:
+              - button "Open" [ref=e16] [cursor=pointer]
+            - listitem [ref=e18]:
+              - button "Open" [ref=e21] [cursor=pointer]
+            - link "Service & Contact" [ref=e23] [cursor=pointer]:
+              - /url: https://www.tui.nl/contact/
+            - listitem [ref=e24]
+        - navigation [ref=e27]:
+          - link "Vakanties" [ref=e28] [cursor=pointer]:
+            - /url: https://www.tui.nl/vakantie/
+            - generic [ref=e29]: Vakanties
+          - link "Vliegtickets" [ref=e30] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/
+            - generic [ref=e31]: Vliegtickets
+          - link "Cruises" [ref=e32] [cursor=pointer]:
+            - /url: https://www.tui.nl/cruise/
+            - generic [ref=e33]: Cruises
+          - button "Meer reizen" [ref=e34]:
+            - button "Meer reizen" [ref=e35]:
+              - generic [ref=e36]: Meer reizen
+              - img [ref=e37]
+          - button "Zoeken" [ref=e39]:
+            - button "Zoeken" [ref=e43] [cursor=pointer]:
+              - generic [ref=e45]: Zoeken
+  - generic [ref=e47]:
+    - generic "location Editorial" [ref=e49]:
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - button "Bestemming of Hotel Location pin" [ref=e57] [cursor=pointer]:
+            - generic [ref=e58]: Bestemming of Hotel
+            - generic [ref=e59]:
+              - textbox "Bestemming of Hotel" [ref=e60]:
+                - /placeholder: Geen voorkeur
+              - img "Location pin"
+          - button "Vertrekdatum Calendar" [ref=e63] [cursor=pointer]:
+            - generic [ref=e64]: Vertrekdatum
+            - generic [ref=e65]:
+              - textbox "Vertrekdatum" [ref=e66]:
+                - /placeholder: Geen voorkeur
+              - img "Calendar"
+          - button "Reisduur Reisduur Chevron down" [ref=e69] [cursor=pointer]:
+            - generic [ref=e70]: Reisduur
+            - generic [ref=e71]:
+              - button "Reisduur" [ref=e73]:
+                - generic [ref=e74]: Reisduur
+              - img "Chevron down"
+          - button "Reiziger(s) 2 volwassenen Passengers" [ref=e77] [cursor=pointer]:
+            - generic [ref=e78]: Reiziger(s)
+            - generic [ref=e79]:
+              - textbox "Reiziger(s)" [ref=e80]: 2 volwassenen
+              - img "Passengers"
+          - button "button_Zoeken" [ref=e82] [cursor=pointer]: Zoeken
+        - button "Zoekopdracht wissen" [ref=e84] [cursor=pointer]
+    - generic [ref=e88]:
+      - generic [ref=e91]:
+        - generic [ref=e92]: Filters
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - generic [ref=e96]: Verzorging
+            - list [ref=e97]:
+              - listitem [ref=e98]:
+                - checkbox "checkbox" [ref=e100]:
+                  - img [ref=e102] [cursor=pointer]
+                  - generic [ref=e103] [cursor=pointer]:
+                    - generic [ref=e104]: Logies
+                    - generic "count" [ref=e105]: (16)
+              - listitem [ref=e107]:
+                - checkbox "checkbox" [ref=e109]:
+                  - img [ref=e111] [cursor=pointer]
+                  - generic [ref=e112] [cursor=pointer]:
+                    - generic [ref=e113]: Ontbijt
+                    - generic "count" [ref=e114]: (13)
+              - listitem [ref=e116]:
+                - checkbox "checkbox" [ref=e118]:
+                  - img [ref=e120] [cursor=pointer]
+                  - generic [ref=e121] [cursor=pointer]:
+                    - generic [ref=e122]: Halfpension
+                    - generic "count" [ref=e123]: (1)
+              - listitem [ref=e125]:
+                - checkbox "checkbox" [ref=e127]:
+                  - img [ref=e129] [cursor=pointer]
+                  - generic [ref=e130] [cursor=pointer]:
+                    - generic [ref=e131]: All inclusive
+                    - generic "count" [ref=e132]: (6)
+          - generic [ref=e134]:
+            - generic [ref=e136]: Data & reisduur
+            - generic [ref=e137]:
+              - generic [ref=e139]: Reisduur (in nachten)
+              - list [ref=e140]:
+                - listitem "numberofnight0" [ref=e141] [cursor=pointer]: "7"
+            - generic [ref=e142]:
+              - generic [ref=e144]: Datums
+              - list [ref=e145]:
+                - listitem "availabledate0" [ref=e146] [cursor=pointer]:
+                  - generic [ref=e147]:
+                    - radio "Alle datums" [checked]
+                    - generic [ref=e150]: Alle datums
+                - listitem "availabledate1" [ref=e151] [cursor=pointer]:
+                  - generic [ref=e152]:
+                    - radio "vr 23 okt. 2026"
+                    - generic [ref=e155]: vr 23 okt. 2026
+          - generic [ref=e156]:
+            - generic [ref=e158]: Beoordeling
+            - generic [ref=e159]:
+              - generic [ref=e160]: Klantenbeoordeling
+              - generic [ref=e162]:
+                - radio "5.0 of hoger" [disabled]
+                - generic [ref=e164]: 5.0 of hoger
+              - generic [ref=e166]:
+                - radio "6.0 of hoger" [disabled]
+                - generic [ref=e168]: 6.0 of hoger
+              - generic [ref=e170]:
+                - radio "7.0 of hoger"
+                - generic [ref=e172] [cursor=pointer]: 7.0 of hoger
+              - generic [ref=e174]:
+                - radio "8.0 of hoger"
+                - generic [ref=e176] [cursor=pointer]: 8.0 of hoger
+              - generic [ref=e178]:
+                - radio "9.0 of hoger"
+                - generic [ref=e180] [cursor=pointer]: 9.0 of hoger
+            - generic [ref=e181]:
+              - generic [ref=e182]: TUI classificatie
+              - generic "tuiratingoption0" [ref=e183] [cursor=pointer]:
+                - generic [ref=e184]:
+                  - radio "ratings en hoger" [disabled]
+                  - generic [ref=e186]:
+                    - generic "ratings" [ref=e187]:
+                      - img [ref=e189]
+                    - generic [ref=e190]: en hoger
+              - generic "tuiratingoption1" [ref=e191] [cursor=pointer]:
+                - generic [ref=e192]:
+                  - radio "ratings en hoger"
+                  - generic [ref=e194]:
+                    - generic "ratings" [ref=e195]:
+                      - img [ref=e197]
+                      - img [ref=e199]
+                    - generic [ref=e200]: en hoger
+              - generic "tuiratingoption2" [ref=e201] [cursor=pointer]:
+                - generic [ref=e202]:
+                  - radio "ratings en hoger"
+                  - generic [ref=e204]:
+                    - generic "ratings" [ref=e205]:
+                      - img [ref=e207]
+                      - img [ref=e209]
+                      - img [ref=e211]
+                    - generic [ref=e212]: en hoger
+              - generic "tuiratingoption3" [ref=e213] [cursor=pointer]:
+                - generic [ref=e214]:
+                  - radio "ratings en hoger"
+                  - generic [ref=e216]:
+                    - generic "ratings" [ref=e217]:
+                      - img [ref=e219]
+                      - img [ref=e221]
+                      - img [ref=e223]
+                      - img [ref=e225]
+                    - generic [ref=e226]: en hoger
+              - generic "tuiratingoption4" [ref=e227] [cursor=pointer]:
+                - generic [ref=e228]:
+                  - radio "ratings"
+                  - generic "ratings" [ref=e231]:
+                    - img [ref=e233]
+                    - img [ref=e235]
+                    - img [ref=e237]
+                    - img [ref=e239]
+                    - img [ref=e241]
+          - generic [ref=e242]:
+            - generic [ref=e244]: Vluchten
+            - generic [ref=e245]:
+              - generic "Vertrekluchthavenstitle" [ref=e246]: Vertrekluchthavens
+              - list [ref=e247]:
+                - listitem "departurePointsflight filter type0" [ref=e248]:
+                  - checkbox "checkbox" [ref=e250]:
+                    - img [ref=e252] [cursor=pointer]
+                    - generic "Amsterdamfilter" [ref=e254] [cursor=pointer]: Amsterdam
+          - generic [ref=e255]:
+            - generic [ref=e257]: Bestemming
+            - list [ref=e258]:
+              - listitem [ref=e259]:
+                - generic "destination name filter" [ref=e260]:
+                  - checkbox "checkbox" [ref=e262]:
+                    - img [ref=e264] [cursor=pointer]
+                    - generic [ref=e265] [cursor=pointer]: Aruba
+                - list [ref=e267]:
+                  - listitem "Aruba0" [ref=e268]:
+                    - checkbox "checkbox" [ref=e270]:
+                      - img [ref=e272] [cursor=pointer]
+                      - generic [ref=e273] [cursor=pointer]:
+                        - text: Oranjestad
+                        - generic "destinations count" [ref=e274]: (5)
+                  - listitem "Aruba1" [ref=e276]:
+                    - checkbox "checkbox" [ref=e278]:
+                      - img [ref=e280] [cursor=pointer]
+                      - generic [ref=e281] [cursor=pointer]:
+                        - text: Palm Beach
+                        - generic "destinations count" [ref=e282]: (5)
+                  - listitem "Aruba2" [ref=e284]:
+                    - checkbox "checkbox" [ref=e286]:
+                      - img [ref=e288] [cursor=pointer]
+                      - generic [ref=e289] [cursor=pointer]:
+                        - text: Eagle Beach
+                        - generic "destinations count" [ref=e290]: (4)
+                  - listitem "Aruba3" [ref=e292]:
+                    - checkbox "checkbox" [ref=e294]:
+                      - img [ref=e296] [cursor=pointer]
+                      - generic [ref=e297] [cursor=pointer]:
+                        - text: Druif Beach
+                        - generic "destinations count" [ref=e298]: (4)
+                  - listitem "Aruba4" [ref=e300]:
+                    - checkbox "checkbox" [ref=e302]:
+                      - img [ref=e304] [cursor=pointer]
+                      - generic [ref=e305] [cursor=pointer]:
+                        - text: Bubali
+                        - generic "destinations count" [ref=e306]: (1)
+                  - listitem "Aruba5" [ref=e308]:
+                    - checkbox "checkbox" [ref=e310]:
+                      - img [ref=e312] [cursor=pointer]
+                      - generic [ref=e313] [cursor=pointer]:
+                        - text: Noord
+                        - generic "destinations count" [ref=e314]: (1)
+                  - listitem "Aruba6" [ref=e316]:
+                    - checkbox "checkbox" [ref=e318]:
+                      - img [ref=e320] [cursor=pointer]
+                      - generic [ref=e321] [cursor=pointer]:
+                        - text: Santa Cruz
+                        - generic "destinations count" [ref=e322]: (1)
+                  - listitem "Aruba7" [ref=e324]:
+                    - checkbox "checkbox" [ref=e326]:
+                      - img [ref=e328] [cursor=pointer]
+                      - generic [ref=e329] [cursor=pointer]:
+                        - text: Paradera
+                        - generic "destinations count" [ref=e330]: (1)
+                  - listitem "Aruba8" [ref=e332]:
+                    - checkbox "checkbox" [ref=e334]:
+                      - img [ref=e336] [cursor=pointer]
+                      - generic [ref=e337] [cursor=pointer]:
+                        - text: Cunucu Abao
+                        - generic "destinations count" [ref=e338]: (1)
+          - generic [ref=e340]:
+            - generic [ref=e342]: Faciliteiten
+            - list [ref=e344]:
+              - listitem "facilitiesOptions0" [ref=e345]:
+                - checkbox "checkbox" [ref=e346]:
+                  - img [ref=e348] [cursor=pointer]
+                  - generic [ref=e349] [cursor=pointer]:
+                    - text: Bar
+                    - generic [ref=e350]: (16)
+              - listitem "facilitiesOptions1" [ref=e351]:
+                - checkbox "checkbox" [ref=e352]:
+                  - img [ref=e354] [cursor=pointer]
+                  - generic [ref=e355] [cursor=pointer]:
+                    - text: Restaurant
+                    - generic [ref=e356]: (18)
+              - listitem "facilitiesOptions2" [ref=e357]:
+                - checkbox "checkbox" [ref=e358]:
+                  - img [ref=e360] [cursor=pointer]
+                  - generic [ref=e361] [cursor=pointer]:
+                    - text: Wifi in openbare ruimtes - gratis
+                    - generic [ref=e362]: (23)
+              - listitem "facilitiesOptions3" [ref=e363]:
+                - checkbox "checkbox" [ref=e364]:
+                  - img [ref=e366] [cursor=pointer]
+                  - generic [ref=e367] [cursor=pointer]:
+                    - text: Zwembad
+                    - generic [ref=e368]: (23)
+          - generic [ref=e369]:
+            - generic [ref=e371]: Vakantietype
+            - generic [ref=e372]:
+              - generic "title" [ref=e373]: Vakantie concepten
+              - list [ref=e374]:
+                - listitem "collectionsfilter0" [ref=e375]:
+                  - checkbox "checkbox" [ref=e378]:
+                    - img [ref=e380] [cursor=pointer]
+                    - generic [ref=e381] [cursor=pointer]:
+                      - generic "filter name" [ref=e382]: RIU
+                      - generic "accommodation count" [ref=e383]: (1)
+          - generic [ref=e384]:
+            - generic [ref=e386]: Prijs
+            - generic "price slider" [ref=e387]:
+              - generic [ref=e388]:
+                - generic [ref=e389]:
+                  - text: Minder dan
+                  - generic [ref=e390]: €2700 per persoon
+                - slider [ref=e392] [cursor=pointer]: "2700"
+      - generic [ref=e393]:
+        - generic [ref=e394]:
+          - generic "holiday count" [ref=e395]: 20 vakanties gevonden
+          - generic [ref=e396]:
+            - generic [ref=e397]: "SORTEREN OP:"
+            - generic [ref=e400]:
+              - generic [ref=e401]: Meest geboekt
+              - img [ref=e403]
+              - combobox [ref=e406]:
+                - option "Meest geboekt" [selected]
+                - option "Prijs (laag-hoog)"
+                - option "Prijs (hoog-laag)"
+                - option "Score beoordeling (hoog - laag)"
+                - option "Kortingsbedrag"
+        - generic [ref=e407]:
+          - generic [ref=e414]:
+            - generic [ref=e420] [cursor=pointer]:
+              - generic [ref=e428]:
+                - img "icon for RIU"
+              - img [ref=e449]
+            - generic [ref=e454]:
+              - generic [ref=e455]:
+                - heading "accomodation name" [level=5] [ref=e458]:
+                  - link "accomodation name" [ref=e459] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0210201&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=c61443b1-562e-4c32-8240-c3709ed579cc:1:1-2-3&outtransfer=f0c983c6-0fb4-4b42-8d68-1d12c4e60bd1:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=8557c619-014c-4c6b-862d-0601ff8d5e6a&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=741dc24f-b039-4e43-b8d6-91a72ad322e4&&greatDealDiscount=0&bb=GT06-AI&price=pp
+                    - text: Hotel Riu Palace Aruba
+                - paragraph [ref=e461]: Palm Beach, Aruba, Aruba
+                - generic [ref=e463]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e464]:
+                - generic "ratings" [ref=e465]:
+                  - img [ref=e467]
+                  - img [ref=e469]
+                  - img [ref=e471]
+                  - img [ref=e473]
+                  - img [ref=e475]
+                - generic [ref=e476]:
+                  - text: 8.5Heel goed -
+                  - link "337 Beoordelingen" [ref=e477] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0210201&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=c61443b1-562e-4c32-8240-c3709ed579cc:1:1-2-3&outtransfer=f0c983c6-0fb4-4b42-8d68-1d12c4e60bd1:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=8557c619-014c-4c6b-862d-0601ff8d5e6a&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=741dc24f-b039-4e43-b8d6-91a72ad322e4&#guestreviews
+                    - generic [ref=e478]: 337 Beoordelingen
+              - list [ref=e479]:
+                - listitem "duration" [ref=e480]:
+                  - img [ref=e482]
+                  - generic [ref=e483]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e484]:
+                  - img [ref=e486]
+                  - generic [ref=e488]:
+                    - text: Tweepersoonskamer, Voordeel, Frans balkon, 1-4 pers.
+                    - generic [ref=e489] [cursor=pointer]: Slechts 8 kamers beschikbaar
+                - listitem "flights" [ref=e490]:
+                  - img [ref=e492]
+                  - generic [ref=e494]:
+                    - generic [ref=e495]:
+                      - text: Amsterdam
+                      - generic [ref=e496]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e497]: "- TUI fly"
+                    - generic [ref=e498]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e500]:
+              - separator [ref=e501]
+              - generic [ref=e503]:
+                - generic [ref=e506]:
+                  - generic [ref=e507]:
+                    - text: €1950 p.p.
+                    - generic [ref=e508]: (All inclusive)
+                  - generic [ref=e509]:
+                    - generic [ref=e510]: €5849 totale reissom
+                    - img [ref=e512] [cursor=pointer]
+                  - generic [ref=e513]:
+                    - generic [ref=e515]: Inclusief €390 p.p. korting
+                    - generic [ref=e516]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e519]:
+                  - link "button" [ref=e520] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0210201&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=c61443b1-562e-4c32-8240-c3709ed579cc:1:1-2-3&outtransfer=f0c983c6-0fb4-4b42-8d68-1d12c4e60bd1:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=8557c619-014c-4c6b-862d-0601ff8d5e6a&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=741dc24f-b039-4e43-b8d6-91a72ad322e4&&greatDealDiscount=0&bb=GT06-AI&price=pp
+                    - button "button" [ref=e521]: ONTDEK
+          - generic [ref=e528]:
+            - img [ref=e561] [cursor=pointer]
+            - generic [ref=e566]:
+              - generic [ref=e567]:
+                - heading "accomodation name" [level=5] [ref=e570]:
+                  - link "accomodation name" [ref=e571] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070051&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=cdeeaf9e-b669-403f-b9e9-5fae21bc08c9&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=9165e8cc-625e-4d90-9dfa-d3a78615a22a&&greatDealDiscount=0&bb=GT06-AI&price=pp
+                    - text: Tamarijn Aruba All Inclusive
+                - paragraph [ref=e573]: Druif Beach, Aruba, Aruba
+                - generic [ref=e575]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e576]:
+                - generic "ratings" [ref=e577]:
+                  - img [ref=e579]
+                  - img [ref=e581]
+                  - img [ref=e583]
+                  - img [ref=e585]
+                - generic [ref=e586]:
+                  - text: 8.7Heel goed -
+                  - link "80 Beoordelingen" [ref=e587] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070051&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=cdeeaf9e-b669-403f-b9e9-5fae21bc08c9&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=9165e8cc-625e-4d90-9dfa-d3a78615a22a&#guestreviews
+                    - generic [ref=e588]: 80 Beoordelingen
+              - list [ref=e589]:
+                - listitem "duration" [ref=e590]:
+                  - img [ref=e592]
+                  - generic [ref=e593]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e594]:
+                  - img [ref=e596]
+                  - generic [ref=e598]:
+                    - text: Tweepersoonskamer, Strandzijde, Balkon of terras, Zeezicht, 1 Kingsize bed, Deluxe, 1-4 pers.
+                    - generic [ref=e599] [cursor=pointer]: Slechts 5 kamers beschikbaar
+                - listitem "flights" [ref=e600]:
+                  - img [ref=e602]
+                  - generic [ref=e604]:
+                    - generic [ref=e605]:
+                      - text: Amsterdam
+                      - generic [ref=e606]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e607]: "- TUI fly"
+                    - generic [ref=e608]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e610]:
+              - separator [ref=e611]
+              - generic [ref=e613]:
+                - generic [ref=e616]:
+                  - generic [ref=e617]:
+                    - text: €2590 p.p.
+                    - generic [ref=e618]: (All inclusive)
+                  - generic [ref=e619]:
+                    - generic [ref=e620]: €7769 totale reissom
+                    - img [ref=e622] [cursor=pointer]
+                  - generic [ref=e623]:
+                    - generic [ref=e625]: Inclusief €504 p.p. korting
+                    - generic [ref=e626]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e629]:
+                  - link "button" [ref=e630] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070051&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=cdeeaf9e-b669-403f-b9e9-5fae21bc08c9&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=9165e8cc-625e-4d90-9dfa-d3a78615a22a&&greatDealDiscount=0&bb=GT06-AI&price=pp
+                    - button "button" [ref=e631]: ONTDEK
+          - generic [ref=e638]:
+            - img [ref=e671] [cursor=pointer]
+            - generic [ref=e676]:
+              - generic [ref=e677]:
+                - heading "accomodation name" [level=5] [ref=e680]:
+                  - link "accomodation name" [ref=e681] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0414243&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=0c4e7517-b2f7-43fe-b867-fea853a0e00e:1:1-2-3&outtransfer=cd0f5164-6562-421f-a835-f55957055e6a:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=cd1fe25f-e116-4140-8ba4-71086d8ecd8b&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=0c030a3e-9ad4-4dbc-a284-558065be3a32&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - text: Camacuri
+                - paragraph [ref=e683]: Oranjestad, Aruba, Aruba
+                - generic [ref=e685]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e686]:
+                - generic "ratings" [ref=e687]:
+                  - img [ref=e689]
+                  - img [ref=e691]
+                  - generic [ref=e692]: Plus
+                - generic [ref=e693]:
+                  - text: 8.1Heel goed -
+                  - link "152 Beoordelingen" [ref=e694] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0414243&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=0c4e7517-b2f7-43fe-b867-fea853a0e00e:1:1-2-3&outtransfer=cd0f5164-6562-421f-a835-f55957055e6a:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=cd1fe25f-e116-4140-8ba4-71086d8ecd8b&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=0c030a3e-9ad4-4dbc-a284-558065be3a32&#guestreviews
+                    - generic [ref=e695]: 152 Beoordelingen
+              - list [ref=e696]:
+                - listitem "duration" [ref=e697]:
+                  - img [ref=e699]
+                  - generic [ref=e700]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e701]:
+                  - img [ref=e703]
+                  - generic [ref=e705]:
+                    - text: 1-kamer Appartement, 1-3 pers.
+                    - generic [ref=e706] [cursor=pointer]: Slechts 2 kamers beschikbaar
+                - listitem "flights" [ref=e707]:
+                  - img [ref=e709]
+                  - generic [ref=e711]:
+                    - generic [ref=e712]:
+                      - text: Amsterdam
+                      - generic [ref=e713]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e714]: "- TUI fly"
+                    - generic [ref=e715]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e717]:
+              - separator [ref=e718]
+              - generic [ref=e720]:
+                - generic [ref=e723]:
+                  - generic [ref=e724]:
+                    - text: €1300 p.p.
+                    - generic [ref=e725]: (Logies)
+                  - generic [ref=e726]:
+                    - generic [ref=e727]: €3898 totale reissom
+                    - img [ref=e729] [cursor=pointer]
+                  - generic [ref=e730]:
+                    - generic [ref=e732]: Inclusief €217 p.p. korting
+                    - generic [ref=e733]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e736]:
+                  - link "button" [ref=e737] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0414243&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=0c4e7517-b2f7-43fe-b867-fea853a0e00e:1:1-2-3&outtransfer=cd0f5164-6562-421f-a835-f55957055e6a:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=cd1fe25f-e116-4140-8ba4-71086d8ecd8b&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=0c030a3e-9ad4-4dbc-a284-558065be3a32&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - button "button" [ref=e738]: ONTDEK
+          - generic [ref=e745]:
+            - img [ref=e778] [cursor=pointer]
+            - generic [ref=e783]:
+              - generic [ref=e784]:
+                - heading "accomodation name" [level=5] [ref=e787]:
+                  - link "accomodation name" [ref=e788] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070048&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=7aa72c22-5d8b-4c2a-b0c2-d10872290cbc&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=32bca451-d75a-48e8-aea6-1ff3810ec72d&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - text: Divi Village Golf & Beach Resort
+                - paragraph [ref=e790]: Druif Beach, Aruba, Aruba
+                - generic [ref=e792]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e793]:
+                - generic "ratings" [ref=e794]:
+                  - img [ref=e796]
+                  - img [ref=e798]
+                  - img [ref=e800]
+                  - img [ref=e802]
+                - generic [ref=e803]:
+                  - text: 8.8Heel goed -
+                  - link "31 Beoordelingen" [ref=e804] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070048&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=7aa72c22-5d8b-4c2a-b0c2-d10872290cbc&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=32bca451-d75a-48e8-aea6-1ff3810ec72d&#guestreviews
+                    - generic [ref=e805]: 31 Beoordelingen
+              - list [ref=e806]:
+                - listitem "duration" [ref=e807]:
+                  - img [ref=e809]
+                  - generic [ref=e810]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e811]:
+                  - img [ref=e813]
+                  - generic [ref=e815]: 1-kamer Appartement, Balkon of terras, Tuinzicht, 1-4 pers.
+                - listitem "flights" [ref=e816]:
+                  - img [ref=e818]
+                  - generic [ref=e820]:
+                    - generic [ref=e821]:
+                      - text: Amsterdam
+                      - generic [ref=e822]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e823]: "- TUI fly"
+                    - generic [ref=e824]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e826]:
+              - separator [ref=e827]
+              - generic [ref=e829]:
+                - generic [ref=e832]:
+                  - generic [ref=e833]:
+                    - text: €1776 p.p.
+                    - generic [ref=e834]: (Logies)
+                  - generic [ref=e835]:
+                    - generic [ref=e836]: €5326 totale reissom
+                    - img [ref=e838] [cursor=pointer]
+                  - generic [ref=e839]:
+                    - generic [ref=e841]: Inclusief €256 p.p. korting
+                    - generic [ref=e842]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e845]:
+                  - link "button" [ref=e846] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070048&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=7aa72c22-5d8b-4c2a-b0c2-d10872290cbc&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=32bca451-d75a-48e8-aea6-1ff3810ec72d&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - button "button" [ref=e847]: ONTDEK
+          - generic [ref=e854]:
+            - img [ref=e887] [cursor=pointer]
+            - generic [ref=e892]:
+              - generic [ref=e893]:
+                - heading "accomodation name" [level=5] [ref=e896]:
+                  - link "accomodation name" [ref=e897] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0210772&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=e15db7f0-1fce-4135-bc07-b9dda0b8db3f&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=47f25d41-eec3-4a5d-835e-84f0f706b59d&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - text: Divi Dutch Village Resort
+                - paragraph [ref=e899]: Druif Beach, Aruba, Aruba
+                - generic [ref=e901]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e902]:
+                - generic "ratings" [ref=e903]:
+                  - img [ref=e905]
+                  - img [ref=e907]
+                  - img [ref=e909]
+                  - img [ref=e911]
+                - generic [ref=e912]:
+                  - text: 8.7Heel goed -
+                  - link "26 Beoordelingen" [ref=e913] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0210772&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=e15db7f0-1fce-4135-bc07-b9dda0b8db3f&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=47f25d41-eec3-4a5d-835e-84f0f706b59d&#guestreviews
+                    - generic [ref=e914]: 26 Beoordelingen
+              - list [ref=e915]:
+                - listitem "duration" [ref=e916]:
+                  - img [ref=e918]
+                  - generic [ref=e919]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e920]:
+                  - img [ref=e922]
+                  - generic [ref=e924]:
+                    - text: 1-kamer Appartement, Balkon of terras, Tuinzicht, 1-4 pers.
+                    - generic [ref=e925] [cursor=pointer]: Slechts 5 kamers beschikbaar
+                - listitem "flights" [ref=e926]:
+                  - img [ref=e928]
+                  - generic [ref=e930]:
+                    - generic [ref=e931]:
+                      - text: Amsterdam
+                      - generic [ref=e932]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e933]: "- TUI fly"
+                    - generic [ref=e934]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e936]:
+              - separator [ref=e937]
+              - generic [ref=e939]:
+                - generic [ref=e942]:
+                  - generic [ref=e943]:
+                    - text: €1822 p.p.
+                    - generic [ref=e944]: (Logies)
+                  - generic [ref=e945]:
+                    - generic [ref=e946]: €5464 totale reissom
+                    - img [ref=e948] [cursor=pointer]
+                  - generic [ref=e949]:
+                    - generic [ref=e951]: Inclusief €261 p.p. korting
+                    - generic [ref=e952]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e955]:
+                  - link "button" [ref=e956] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0210772&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=e15db7f0-1fce-4135-bc07-b9dda0b8db3f&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=47f25d41-eec3-4a5d-835e-84f0f706b59d&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - button "button" [ref=e957]: ONTDEK
+          - generic [ref=e964]:
+            - img [ref=e997] [cursor=pointer]
+            - generic [ref=e1002]:
+              - generic [ref=e1003]:
+                - heading "accomodation name" [level=5] [ref=e1006]:
+                  - link "accomodation name" [ref=e1007] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0522392&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=a74a470d-f398-4fb5-bcd0-7ca3805b51f9:1:1-2-3&outtransfer=c87d7b8c-2918-44d2-8622-17507e3114f7:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=7c11d944-87ad-4efb-a8ff-5bc71fd598d6&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=d0cb2367-072c-4ce6-a77f-d6039357e303&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - text: Amsterdam Manor Beach Resort
+                - paragraph [ref=e1009]: Eagle Beach, Aruba, Aruba
+                - generic [ref=e1011]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e1012]:
+                - generic "ratings" [ref=e1013]:
+                  - img [ref=e1015]
+                  - img [ref=e1017]
+                  - img [ref=e1019]
+                  - img [ref=e1021]
+                - generic [ref=e1022]:
+                  - text: 8.9Heel goed -
+                  - link "47 Beoordelingen" [ref=e1023] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0522392&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=a74a470d-f398-4fb5-bcd0-7ca3805b51f9:1:1-2-3&outtransfer=c87d7b8c-2918-44d2-8622-17507e3114f7:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=7c11d944-87ad-4efb-a8ff-5bc71fd598d6&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=d0cb2367-072c-4ce6-a77f-d6039357e303&#guestreviews
+                    - generic [ref=e1024]: 47 Beoordelingen
+              - list [ref=e1025]:
+                - listitem "duration" [ref=e1026]:
+                  - img [ref=e1028]
+                  - generic [ref=e1029]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e1030]:
+                  - img [ref=e1032]
+                  - generic [ref=e1034]:
+                    - text: 2-kamer Appartement, Terras, Zeezicht, 1-4 pers.
+                    - generic [ref=e1035] [cursor=pointer]: Slechts 8 kamers beschikbaar
+                - listitem "flights" [ref=e1036]:
+                  - img [ref=e1038]
+                  - generic [ref=e1040]:
+                    - generic [ref=e1041]:
+                      - text: Amsterdam
+                      - generic [ref=e1042]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e1043]: "- TUI fly"
+                    - generic [ref=e1044]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e1046]:
+              - separator [ref=e1047]
+              - generic [ref=e1049]:
+                - generic [ref=e1052]:
+                  - generic [ref=e1053]:
+                    - text: €1921 p.p.
+                    - generic [ref=e1054]: (Logies)
+                  - generic [ref=e1055]:
+                    - generic [ref=e1056]: €5760 totale reissom
+                    - img [ref=e1058] [cursor=pointer]
+                  - generic [ref=e1059]:
+                    - generic [ref=e1061]: Inclusief €315 p.p. korting
+                    - generic [ref=e1062]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e1065]:
+                  - link "button" [ref=e1066] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0522392&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=a74a470d-f398-4fb5-bcd0-7ca3805b51f9:1:1-2-3&outtransfer=c87d7b8c-2918-44d2-8622-17507e3114f7:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=7c11d944-87ad-4efb-a8ff-5bc71fd598d6&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=d0cb2367-072c-4ce6-a77f-d6039357e303&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - button "button" [ref=e1067]: ONTDEK
+          - generic [ref=e1074]:
+            - img [ref=e1107] [cursor=pointer]
+            - generic [ref=e1112]:
+              - generic [ref=e1113]:
+                - heading "accomodation name" [level=5] [ref=e1116]:
+                  - link "accomodation name" [ref=e1117] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070119&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=5b935e30-7447-4cb1-95ff-cde74eccdc83&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=a777acc6-edf6-4903-ac7e-52ddae6b0d25&&greatDealDiscount=0&bb=GT06-AI&price=pp
+                    - text: Divi Aruba All Inclusive
+                - paragraph [ref=e1119]: Druif Beach, Aruba, Aruba
+                - generic [ref=e1121]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e1122]:
+                - generic "ratings" [ref=e1123]:
+                  - img [ref=e1125]
+                  - img [ref=e1127]
+                  - img [ref=e1129]
+                  - img [ref=e1131]
+                - generic [ref=e1132]:
+                  - text: 8.5Heel goed -
+                  - link "39 Beoordelingen" [ref=e1133] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070119&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=5b935e30-7447-4cb1-95ff-cde74eccdc83&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=a777acc6-edf6-4903-ac7e-52ddae6b0d25&#guestreviews
+                    - generic [ref=e1134]: 39 Beoordelingen
+              - list [ref=e1135]:
+                - listitem "duration" [ref=e1136]:
+                  - img [ref=e1138]
+                  - generic [ref=e1139]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e1140]:
+                  - img [ref=e1142]
+                  - generic [ref=e1144]:
+                    - text: Tweepersoonskamer, Balkon of terras, Tuinzicht, 1-4 pers.
+                    - generic [ref=e1145] [cursor=pointer]: Slechts 5 kamers beschikbaar
+                - listitem "flights" [ref=e1146]:
+                  - img [ref=e1148]
+                  - generic [ref=e1150]:
+                    - generic [ref=e1151]:
+                      - text: Amsterdam
+                      - generic [ref=e1152]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e1153]: "- TUI fly"
+                    - generic [ref=e1154]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e1156]:
+              - separator [ref=e1157]
+              - generic [ref=e1159]:
+                - generic [ref=e1162]:
+                  - generic [ref=e1163]:
+                    - text: €2692 p.p.
+                    - generic [ref=e1164]: (All inclusive)
+                  - generic [ref=e1165]:
+                    - generic [ref=e1166]: €8074 totale reissom
+                    - img [ref=e1168] [cursor=pointer]
+                  - generic [ref=e1169]:
+                    - generic [ref=e1171]: Inclusief €521 p.p. korting
+                    - generic [ref=e1172]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e1175]:
+                  - link "button" [ref=e1176] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0070119&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=284fea9d-96bf-4ac5-aeb8-f7b55a6c681a:1:1-2-3&outtransfer=3b28ce34-aa63-4a17-86d4-b33443f0a9c6:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AI&searchType=search&durationCode=7115&productId=5b935e30-7447-4cb1-95ff-cde74eccdc83&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=a777acc6-edf6-4903-ac7e-52ddae6b0d25&&greatDealDiscount=0&bb=GT06-AI&price=pp
+                    - button "button" [ref=e1177]: ONTDEK
+          - generic [ref=e1184]:
+            - img [ref=e1217] [cursor=pointer]
+            - generic [ref=e1222]:
+              - generic [ref=e1223]:
+                - heading "accomodation name" [level=5] [ref=e1226]:
+                  - link "accomodation name" [ref=e1227] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0962024&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=0c4e7517-b2f7-43fe-b867-fea853a0e00e:1:1-2-3&outtransfer=cd0f5164-6562-421f-a835-f55957055e6a:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=5ec47593-7c3f-4a5a-be09-8613e7608b7e&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=bc324b02-2f7c-4740-ad14-99d047bccf38&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - text: Renaissance Wind Creek Aruba Resort
+                - paragraph [ref=e1229]: Oranjestad, Aruba, Aruba
+                - generic [ref=e1231]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e1232]:
+                - generic "ratings" [ref=e1233]:
+                  - img [ref=e1235]
+                  - img [ref=e1237]
+                  - img [ref=e1239]
+                  - img [ref=e1241]
+                  - generic [ref=e1242]: Plus
+                - generic [ref=e1243]:
+                  - text: 8.7Heel goed -
+                  - link "44 Beoordelingen" [ref=e1244] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0962024&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=0c4e7517-b2f7-43fe-b867-fea853a0e00e:1:1-2-3&outtransfer=cd0f5164-6562-421f-a835-f55957055e6a:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=5ec47593-7c3f-4a5a-be09-8613e7608b7e&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=bc324b02-2f7c-4740-ad14-99d047bccf38&#guestreviews
+                    - generic [ref=e1245]: 44 Beoordelingen
+              - list [ref=e1246]:
+                - listitem "duration" [ref=e1247]:
+                  - img [ref=e1249]
+                  - generic [ref=e1250]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e1251]:
+                  - img [ref=e1253]
+                  - generic [ref=e1255]: Suite, Familiezone, Balkon of terras, Beperkt landzicht, 1-4 pers.
+                - listitem "flights" [ref=e1256]:
+                  - img [ref=e1258]
+                  - generic [ref=e1260]:
+                    - generic [ref=e1261]:
+                      - text: Amsterdam
+                      - generic [ref=e1262]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e1263]: "- TUI fly"
+                    - generic [ref=e1264]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e1266]:
+              - separator [ref=e1267]
+              - generic [ref=e1269]:
+                - generic [ref=e1272]:
+                  - generic [ref=e1273]:
+                    - text: €2012 p.p.
+                    - generic [ref=e1274]: (Logies)
+                  - generic [ref=e1275]:
+                    - generic [ref=e1276]: €6034 totale reissom
+                    - img [ref=e1278] [cursor=pointer]
+                  - generic [ref=e1279]:
+                    - generic [ref=e1281]: Inclusief €786 p.p. korting
+                    - generic [ref=e1282]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e1285]:
+                  - link "button" [ref=e1286] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0962024&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=0c4e7517-b2f7-43fe-b867-fea853a0e00e:1:1-2-3&outtransfer=cd0f5164-6562-421f-a835-f55957055e6a:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=5ec47593-7c3f-4a5a-be09-8613e7608b7e&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=bc324b02-2f7c-4740-ad14-99d047bccf38&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - button "button" [ref=e1287]: ONTDEK
+          - generic [ref=e1294]:
+            - img [ref=e1327] [cursor=pointer]
+            - generic [ref=e1332]:
+              - generic [ref=e1333]:
+                - heading "accomodation name" [level=5] [ref=e1336]:
+                  - link "accomodation name" [ref=e1337] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0393083&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=46805b83-b3e3-4a3a-8563-a7fecc440553:1:1-2-3&outtransfer=8f8736d0-fe83-492d-98e3-d66173ddc277:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-BR&searchType=search&durationCode=7115&productId=98dd48a0-f929-4ab1-9964-36e2aae14729&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=113cdd70-153f-44a0-a4e8-a8c05aab6069&&greatDealDiscount=0&bb=GT06-BR&price=pp
+                    - text: Aruba Blue Village
+                - paragraph [ref=e1339]: Cunucu Abao, Aruba, Aruba
+                - generic [ref=e1341]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e1342]:
+                - generic "ratings" [ref=e1343]:
+                  - img [ref=e1345]
+                  - img [ref=e1347]
+                  - img [ref=e1349]
+                - generic [ref=e1350]:
+                  - text: 8.5Heel goed -
+                  - link "225 Beoordelingen" [ref=e1351] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0393083&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=46805b83-b3e3-4a3a-8563-a7fecc440553:1:1-2-3&outtransfer=8f8736d0-fe83-492d-98e3-d66173ddc277:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-BR&searchType=search&durationCode=7115&productId=98dd48a0-f929-4ab1-9964-36e2aae14729&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=113cdd70-153f-44a0-a4e8-a8c05aab6069&#guestreviews
+                    - generic [ref=e1352]: 225 Beoordelingen
+              - list [ref=e1353]:
+                - listitem "duration" [ref=e1354]:
+                  - img [ref=e1356]
+                  - generic [ref=e1357]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e1358]:
+                  - img [ref=e1360]
+                  - generic [ref=e1362]: 1-kamer Appartement, Terras, Zwembadzicht, 1-3 pers.
+                - listitem "flights" [ref=e1363]:
+                  - img [ref=e1365]
+                  - generic [ref=e1367]:
+                    - generic [ref=e1368]:
+                      - text: Amsterdam
+                      - generic [ref=e1369]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e1370]: "- TUI fly"
+                    - generic [ref=e1371]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e1373]:
+              - separator [ref=e1374]
+              - generic [ref=e1376]:
+                - generic [ref=e1379]:
+                  - generic [ref=e1380]:
+                    - text: €1268 p.p.
+                    - generic [ref=e1381]: (Ontbijt)
+                  - generic [ref=e1382]:
+                    - generic [ref=e1383]: €3803 totale reissom
+                    - img [ref=e1385] [cursor=pointer]
+                  - generic [ref=e1386]:
+                    - generic [ref=e1388]: Inclusief €202 p.p. korting
+                    - generic [ref=e1389]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e1392]:
+                  - link "button" [ref=e1393] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0393083&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=46805b83-b3e3-4a3a-8563-a7fecc440553:1:1-2-3&outtransfer=8f8736d0-fe83-492d-98e3-d66173ddc277:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-BR&searchType=search&durationCode=7115&productId=98dd48a0-f929-4ab1-9964-36e2aae14729&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=113cdd70-153f-44a0-a4e8-a8c05aab6069&&greatDealDiscount=0&bb=GT06-BR&price=pp
+                    - button "button" [ref=e1394]: ONTDEK
+          - generic [ref=e1401]:
+            - img [ref=e1434] [cursor=pointer]
+            - generic [ref=e1439]:
+              - generic [ref=e1440]:
+                - heading "accomodation name" [level=5] [ref=e1443]:
+                  - link "accomodation name" [ref=e1444] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0366773&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=581e17cf-2a93-4cee-911b-30a8d67fe464:1:1-2-3&outtransfer=d2553656-9bbe-4982-abd6-b460147a4726:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=3f200d39-96e5-4e26-b1dc-2c25dd1c2714&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=9b7fa203-1b69-484e-97d9-eeaa315a45ed&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - text: Paradera Park
+                - paragraph [ref=e1446]: Paradera, Aruba, Aruba
+                - generic [ref=e1448]: Bekijk op kaart
+              - generic "TripAdvisorRating" [ref=e1449]:
+                - generic "ratings" [ref=e1450]:
+                  - img [ref=e1452]
+                  - img [ref=e1454]
+                  - img [ref=e1456]
+                  - generic [ref=e1457]: Plus
+                - generic [ref=e1458]:
+                  - text: 9.2Uitstekend -
+                  - link "62 Beoordelingen" [ref=e1459] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0366773&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=581e17cf-2a93-4cee-911b-30a8d67fe464:1:1-2-3&outtransfer=d2553656-9bbe-4982-abd6-b460147a4726:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=3f200d39-96e5-4e26-b1dc-2c25dd1c2714&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=9b7fa203-1b69-484e-97d9-eeaa315a45ed&#guestreviews
+                    - generic [ref=e1460]: 62 Beoordelingen
+              - list [ref=e1461]:
+                - listitem "duration" [ref=e1462]:
+                  - img [ref=e1464]
+                  - generic [ref=e1465]: vr 23 okt. 2026 - 7 nachten
+                - listitem "room details" [ref=e1466]:
+                  - img [ref=e1468]
+                  - generic [ref=e1470]:
+                    - text: 1-kamer Appartement, Balkon of terras, Tuinzicht, 1-3 pers.
+                    - generic [ref=e1471] [cursor=pointer]: Slechts 5 kamers beschikbaar
+                - listitem "flights" [ref=e1472]:
+                  - img [ref=e1474]
+                  - generic [ref=e1476]:
+                    - generic [ref=e1477]:
+                      - text: Amsterdam
+                      - generic [ref=e1478]: ": 1 tussenlanding - Geen overstap"
+                    - generic [ref=e1479]: "- TUI fly"
+                    - generic [ref=e1480]: Vluchtdetails
+                - listitem "transfers"
+                - generic "commission markers":
+                  - strong
+            - generic [ref=e1482]:
+              - separator [ref=e1483]
+              - generic [ref=e1485]:
+                - generic [ref=e1488]:
+                  - generic [ref=e1489]:
+                    - text: €1629 p.p.
+                    - generic [ref=e1490]: (Logies)
+                  - generic [ref=e1491]:
+                    - generic [ref=e1492]: €4886 totale reissom
+                    - img [ref=e1494] [cursor=pointer]
+                  - generic [ref=e1495]:
+                    - generic [ref=e1497]: Inclusief €219 p.p. korting
+                    - generic [ref=e1498]: Gratis annuleren mogelijk t/m 23 nov. 2025
+                - generic "continue" [ref=e1501]:
+                  - link "button" [ref=e1502] [cursor=pointer]:
+                    - /url: /h/nl/bookaccommodation?productCode=A0366773&noOfAdults=2&noOfChildren=1&childrenAge=5&duration=7&flexibleDays=3&airports%5B%5D=AMS&flexibility=true&when=23-10-2026&outbound=20261023+OR+361+AMSAUA%7C1%7C6979a990-093e-479b-ab81-79593ad9fa9b%7CCONTRACTED&inbound=20261030+OR+361+AUAAMS%7C5%7C021b850f-1312-44d9-9af6-3cd1857de3b0%7CCONTRACTED&intransfer=581e17cf-2a93-4cee-911b-30a8d67fe464:1:1-2-3&outtransfer=d2553656-9bbe-4982-abd6-b460147a4726:1:1-2-3&units%5B%5D=214c7361-352e-5111-931d-e5285c78a2c7:COUNTRY&index=2&bb=GT06-AO&searchType=search&durationCode=7115&productId=3f200d39-96e5-4e26-b1dc-2c25dd1c2714&rmpc=1%7C2%7C0%7C1%7C0%7C5&rmtp=9b7fa203-1b69-484e-97d9-eeaa315a45ed&&greatDealDiscount=0&bb=GT06-AO&price=pp
+                    - button "button" [ref=e1503]: ONTDEK
+          - generic [ref=e1504]:
+            - paragraph [ref=e1505]:
+              - generic [ref=e1506]: 1 - 10
+              - text: VAN
+              - generic [ref=e1507]: "20"
+              - text: vakanties
+            - generic [ref=e1508]:
+              - img
+    - generic [ref=e1514]:
+      - generic [ref=e1515]:
+        - generic [ref=e1516]:
+          - img "Mail" [ref=e1517]
+          - generic [ref=e1518]:
+            - text: Nieuwsbrief
+            - link "Krijg wekelijks de beste deals in je mailbox." [ref=e1519] [cursor=pointer]:
+              - /url: https://www.tui.nl/nieuwsbrief/
+        - generic [ref=e1520]:
+          - button "TUI Nederland" [ref=e1522]:
+            - img "nl" [ref=e1523]
+            - generic [ref=e1524]: TUI Nederland
+          - generic "Social media links" [ref=e1525]:
+            - link "Facebook" [ref=e1526] [cursor=pointer]:
+              - /url: https://nl-nl.facebook.com/TUINederland/
+              - img [ref=e1527]
+            - link "Twitter" [ref=e1528] [cursor=pointer]:
+              - /url: https://twitter.com/tuinederland
+              - img [ref=e1529]
+            - link "Youtube" [ref=e1530] [cursor=pointer]:
+              - /url: https://www.youtube.com/tuinederland
+              - img [ref=e1531]
+            - link "Instagram" [ref=e1532] [cursor=pointer]:
+              - /url: https://www.instagram.com/tuinederland/
+              - img [ref=e1533]
+      - generic [ref=e1534]:
+        - generic "TUI vakanties" [ref=e1535]:
+          - generic [ref=e1536]: TUI vakanties
+          - link "TUI Groups & Incentives" [ref=e1537] [cursor=pointer]:
+            - /url: https://www.tui.nl/groups-incentives/
+          - link "Brochures" [ref=e1538] [cursor=pointer]:
+            - /url: https://www.tui.nl/brochures/
+          - link "Verantwoorder reizen" [ref=e1539] [cursor=pointer]:
+            - /url: https://www.tui.nl/verantwoorder-reizen/
+          - link "Last minute" [ref=e1540] [cursor=pointer]:
+            - /url: https://www.tui.nl/last-minute/
+          - link "Actievoorwaarden" [ref=e1541] [cursor=pointer]:
+            - /url: https://www.tui.nl/campagne-voorwaarden/
+          - link "Blog" [ref=e1542] [cursor=pointer]:
+            - /url: https://www.tui.nl/smile/
+          - link "Sitemap" [ref=e1543] [cursor=pointer]:
+            - /url: https://www.tui.nl/sitemap/
+          - link "TUI België" [ref=e1544] [cursor=pointer]:
+            - /url: https://www.tui.be/nl
+          - link "Reisbureau" [ref=e1545] [cursor=pointer]:
+            - /url: https://www.tui.nl/reisbureaus/
+          - link "Veelgestelde vragen" [ref=e1546] [cursor=pointer]:
+            - /url: https://www.tui.nl/klantenservice/
+        - generic "Goed voorbereid op reis" [ref=e1547]:
+          - generic [ref=e1548]: Goed voorbereid op reis
+          - link "TUI App" [ref=e1549] [cursor=pointer]:
+            - /url: https://www.tui.nl/app/
+          - link "Online inchecken Transavia" [ref=e1550] [cursor=pointer]:
+            - /url: https://www.transavia.com/tui/nl-NL/home/?utm_source=CH-tui&utm_medium=website&utm_campaign=MT
+          - link "Excursies op de bestemming" [ref=e1551] [cursor=pointer]:
+            - /url: https://www.tui.nl/excursies/
+          - link "Goed voorbereid op reis" [ref=e1552] [cursor=pointer]:
+            - /url: https://www.tui.nl/goed-voorbereid-op-reis/
+          - link "Verzekeringen" [ref=e1553] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Autohuur" [ref=e1554] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Parkeren op de luchthaven" [ref=e1555] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Luchthavenvervoer" [ref=e1556] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Visum & vaccinaties" [ref=e1557] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+          - link "Bekijk alle extra's" [ref=e1558] [cursor=pointer]:
+            - /url: https://www.tui.nl/extra/
+        - generic "Vliegen met TUI fly" [ref=e1559]:
+          - generic [ref=e1560]: Vliegen met TUI fly
+          - link "Online inchecken TUI fly" [ref=e1561] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/services/inchecken/
+          - link "Stoelreservering" [ref=e1562] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/services/stoelreservering/
+          - link "Bagage" [ref=e1563] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/services/bagage/
+          - link "Bekijk alle TUI fly services" [ref=e1564] [cursor=pointer]:
+            - /url: https://www.tui.nl/vliegtickets/services/
+          - link "TUI Cargo" [ref=e1565] [cursor=pointer]:
+            - /url: https://www.tuifly.be/nl/cargo/
+        - generic "TUI Nederland" [ref=e1566]:
+          - generic [ref=e1567]: TUI Nederland
+          - link "Over TUI Nederland" [ref=e1568] [cursor=pointer]:
+            - /url: https://www.tui.nl/corporate/nl
+          - link "Pers en media" [ref=e1569] [cursor=pointer]:
+            - /url: https://www.tui.nl/corporate/nl/newsroom
+          - link "Voorwaarden" [ref=e1570] [cursor=pointer]:
+            - /url: https://www.tui.nl/corporate/nl/algemene-voorwaarden
+          - link "Disclaimer" [ref=e1571] [cursor=pointer]:
+            - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - link "Copyright" [ref=e1572] [cursor=pointer]:
+            - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - link "Privacy & cookies" [ref=e1573] [cursor=pointer]:
+            - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - link "Open cookievoorkeuren" [ref=e1574] [cursor=pointer]:
+            - /url: javascript:utag.gdpr.showExplicitConsent()
+          - link "Klacht?" [ref=e1575] [cursor=pointer]:
+            - /url: https://www.tui.nl/klantenservice/?vraag=140863
+          - link "Toegankelijkheid" [ref=e1576] [cursor=pointer]:
+            - /url: https://www.tui.nl/toegankelijkheid/
+          - link "Deel een zorg" [ref=e1577] [cursor=pointer]:
+            - /url: https://www.tuigroup.com/en-en/responsibility/how-to-raise-a-concern
+      - navigation [ref=e1581]:
+        - link "Anvr" [ref=e1582] [cursor=pointer]:
+          - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - img "Anvr" [ref=e1583]
+        - link "sgr" [ref=e1584] [cursor=pointer]:
+          - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - img "sgr" [ref=e1585]
+        - link "calamiteitenfonds" [ref=e1586] [cursor=pointer]:
+          - /url: https://www.tui.nl/voorwaarden-disclaimer-privacy-copyright/
+          - img "calamiteitenfonds" [ref=e1587]
+        - link "thuiswinkel" [ref=e1588] [cursor=pointer]:
+          - /url: https://www.tui.nl/thuiswinkel-waarborg/
+          - img "thuiswinkel" [ref=e1589]
+      - generic [ref=e1591]:
+        - generic [ref=e1592]: © TUI Nederland
+        - generic:
+          - navigation
+```
