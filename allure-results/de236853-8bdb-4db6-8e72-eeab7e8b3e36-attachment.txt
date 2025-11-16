@@ -1,5 +1,0 @@
-Departure airport: Amsterdam
-Destination airport: Aruba
-Departure date: 2026-10-23
-Rooms & Guests: 2 adults, 1 child
-Child age: 5
